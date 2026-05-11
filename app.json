@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Luoja",
+    "slug": "luoja",
+    "version": "1.0.0",
+    "owner": "baldur-expo-account",
+    "newArchEnabled": true,
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff",
+        "hardwareAcceleration": true
+      },
+      "package": "com.baldurexpoaccount.luoja"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "004c9738-5b14-41f5-8806-ec53dcfbb4c6"
+      }
+    }
+  }
+}
